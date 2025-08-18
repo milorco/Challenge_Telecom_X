@@ -1,24 +1,6 @@
 # Challenge_Telecom_X
 Análisis de evasión de clientes
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; line-height: 1.6; color: #333; }
-    h1, h2 { color: #005b96; }
-    h1 { text-align: center; margin-bottom: 10px; }
-    h2 { margin-top: 40px; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
-    p { margin-bottom: 12px; }
-    ul { margin-bottom: 20px; }
-    figure { margin: 20px 0; }
-    figcaption { font-size: 12px; color: #666; text-align: center; }
-    table { border-collapse: collapse; width: 100%; margin: 20px 0; }
-    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
-    th { background: #f2f2f2; }
-  </style>
-</head>
-<body>
 
   <h1>📊 Informe de Evasión de Clientes (Churn)</h1>
   <p style="text-align:center; color:#777;"></p>
